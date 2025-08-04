@@ -1,0 +1,1383 @@
+[
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "boto3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "boto3",
+        "description": "boto3",
+        "detail": "boto3",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "anthropic",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "anthropic",
+        "description": "anthropic",
+        "detail": "anthropic",
+        "documentation": {}
+    },
+    {
+        "label": "Presentation",
+        "importPath": "pptx",
+        "description": "pptx",
+        "isExtraImport": true,
+        "detail": "pptx",
+        "documentation": {}
+    },
+    {
+        "label": "Inches",
+        "importPath": "pptx.util",
+        "description": "pptx.util",
+        "isExtraImport": true,
+        "detail": "pptx.util",
+        "documentation": {}
+    },
+    {
+        "label": "Pt",
+        "importPath": "pptx.util",
+        "description": "pptx.util",
+        "isExtraImport": true,
+        "detail": "pptx.util",
+        "documentation": {}
+    },
+    {
+        "label": "PP_ALIGN",
+        "importPath": "pptx.enum.text",
+        "description": "pptx.enum.text",
+        "isExtraImport": true,
+        "detail": "pptx.enum.text",
+        "documentation": {}
+    },
+    {
+        "label": "RGBColor",
+        "importPath": "pptx.dml.color",
+        "description": "pptx.dml.color",
+        "isExtraImport": true,
+        "detail": "pptx.dml.color",
+        "documentation": {}
+    },
+    {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "django.contrib.auth.models",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "AbstractUser",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "django.contrib.auth.validators",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.contrib.auth.validators",
+        "description": "django.contrib.auth.validators",
+        "detail": "django.contrib.auth.validators",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "django.utils.timezone",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.utils.timezone",
+        "description": "django.utils.timezone",
+        "detail": "django.utils.timezone",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "messages",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "django",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django",
+        "description": "django",
+        "detail": "django",
+        "documentation": {}
+    },
+    {
+        "label": "forms",
+        "importPath": "django",
+        "description": "django",
+        "isExtraImport": true,
+        "detail": "django",
+        "documentation": {}
+    },
+    {
+        "label": "UserCreationForm",
+        "importPath": "django.contrib.auth.forms",
+        "description": "django.contrib.auth.forms",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.forms",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "django.core.exceptions",
+        "description": "django.core.exceptions",
+        "isExtraImport": true,
+        "detail": "django.core.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "ContentFile",
+        "importPath": "django.core.files.base",
+        "description": "django.core.files.base",
+        "isExtraImport": true,
+        "detail": "django.core.files.base",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "get_object_or_404",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "login_required",
+        "importPath": "django.contrib.auth.decorators",
+        "description": "django.contrib.auth.decorators",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "JsonResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "HttpResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_exempt",
+        "importPath": "django.views.decorators.csrf",
+        "description": "django.views.decorators.csrf",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "require_http_methods",
+        "importPath": "django.views.decorators.http",
+        "description": "django.views.decorators.http",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.http",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "static",
+        "importPath": "django.conf.urls.static",
+        "description": "django.conf.urls.static",
+        "isExtraImport": true,
+        "detail": "django.conf.urls.static",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "Presentation",
+        "importPath": "presentations.models",
+        "description": "presentations.models",
+        "isExtraImport": true,
+        "detail": "presentations.models",
+        "documentation": {}
+    },
+    {
+        "label": "PresentationGenerator",
+        "kind": 6,
+        "importPath": "lambda_functions.presentation_generator.handler",
+        "description": "lambda_functions.presentation_generator.handler",
+        "peekOfCode": "class PresentationGenerator:\n    def __init__(self):\n        self.claude_client = anthropic.Anthropic(\n            api_key=os.environ['CLAUDE_API_KEY']\n        )\n        self.s3_client = boto3.client('s3')\n        self.bucket_name = os.environ['S3_BUCKET_NAME']\n        # Presentation styles\n        self.styles = {\n            'business': {",
+        "detail": "lambda_functions.presentation_generator.handler",
+        "documentation": {}
+    },
+    {
+        "label": "lambda_handler",
+        "kind": 2,
+        "importPath": "lambda_functions.presentation_generator.handler",
+        "description": "lambda_functions.presentation_generator.handler",
+        "peekOfCode": "def lambda_handler(event, context):\n    logger.info(f\"Lambda invocation: {json.dumps(event)}\")\n    try:\n        if not event.get('presentation_id'):\n            raise ValueError(\"presentation_id is required\")\n        generator = PresentationGenerator()\n        result = generator.process_presentation(event)\n        return {\n            'statusCode': 200,\n            'body': json.dumps(result)",
+        "detail": "lambda_functions.presentation_generator.handler",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "lambda_functions.presentation_generator.handler",
+        "description": "lambda_functions.presentation_generator.handler",
+        "peekOfCode": "logger = logging.getLogger()\nlogger.setLevel(logging.INFO)\nclass PresentationGenerator:\n    def __init__(self):\n        self.claude_client = anthropic.Anthropic(\n            api_key=os.environ['CLAUDE_API_KEY']\n        )\n        self.s3_client = boto3.client('s3')\n        self.bucket_name = os.environ['S3_BUCKET_NAME']\n        # Presentation styles",
+        "detail": "lambda_functions.presentation_generator.handler",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "presentations.migrations.0001_initial",
+        "description": "presentations.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        ('auth', '0012_alter_user_first_name_max_length'),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name='User',\n            fields=[\n                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),",
+        "detail": "presentations.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "presentations.migrations.0002_alter_user_monthly_limit",
+        "description": "presentations.migrations.0002_alter_user_monthly_limit",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        (\"presentations\", \"0001_initial\"),\n    ]\n    operations = [\n        migrations.AlterField(\n            model_name=\"user\",\n            name=\"monthly_limit\",\n            field=models.IntegerField(default=30),\n        ),",
+        "detail": "presentations.migrations.0002_alter_user_monthly_limit",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "presentations.migrations.0003_presentation_animation_level_presentation_audience_and_more",
+        "description": "presentations.migrations.0003_presentation_animation_level_presentation_audience_and_more",
+        "peekOfCode": "class Migration(migrations.Migration):\n    dependencies = [\n        ('presentations', '0002_alter_user_monthly_limit'),\n    ]\n    operations = [\n        migrations.AddField(\n            model_name='presentation',\n            name='animation_level',\n            field=models.CharField(choices=[('none', 'None'), ('subtle', 'Subtle'), ('moderate', 'Moderate'), ('dynamic', 'Dynamic')], default='subtle', max_length=20),\n        ),",
+        "detail": "presentations.migrations.0003_presentation_animation_level_presentation_audience_and_more",
+        "documentation": {}
+    },
+    {
+        "label": "PresentationsConfig",
+        "kind": 6,
+        "importPath": "presentations.apps",
+        "description": "presentations.apps",
+        "peekOfCode": "class PresentationsConfig(AppConfig):\n    \"\"\"Configuration for presentations app\"\"\"\n    default_auto_field = 'django.db.models.BigAutoField'\n    name = 'presentations'\n    verbose_name = 'Presentations'\n    def ready(self):\n        \"\"\"Import signal handlers when app is ready\"\"\"\n        try:\n            # Import signals if they exist\n            from . import signals",
+        "detail": "presentations.apps",
+        "documentation": {}
+    },
+    {
+        "label": "generate_enhanced_claude_response_with_visuals",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"\n    try:\n        logger.info(f\"Generating enhanced Claude response with visual intelligence\")\n        start_time = time.time()\n        # Extract design preferences\n        design_theme = design_options.get('design_theme', 'clean-minimal')\n        layout_style = design_options.get('layout_style', 'balanced')",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "get_layout_specific_guidance",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def get_layout_specific_guidance(layout_style: str) -> str:\n    \"\"\"Get specific content guidance for each layout style\"\"\"\n    guidance = {\n        'balanced': \"\"\"\n        BALANCED LAYOUT GUIDANCE:\n        - Provide moderate detail in both text and visual suggestions\n        - Content should be 2-3 sentences per slide\n        - Include 4-5 bullet points maximum\n        - Suggest charts for data-heavy slides\n        - Balance information density with visual appeal",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "parse_claude_content_with_visual_instructions",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def parse_claude_content_with_visual_instructions(content: str, design_options: dict) -> dict:\n    \"\"\"\n    Parse Claude's content and extract both text and visual instructions\n    \"\"\"\n    layout_style = design_options.get('layout_style', 'balanced')\n    slides = []\n    # Split into slides\n    slide_sections = re.split(r'## Slide \\d+:', content)\n    slide_sections = [s.strip() for s in slide_sections if s.strip()]\n    for idx, section in enumerate(slide_sections):",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "extract_data_from_hint",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def extract_data_from_hint(data_hint: str) -> dict:\n    \"\"\"\n    Extract structured data from LLM's data hint for chart creation\n    \"\"\"\n    data_hint = data_hint.lower()\n    # Extract percentages\n    percentages = re.findall(r'(\\d+)_?percent', data_hint)\n    # Extract numeric values with units  \n    numbers = re.findall(r'(\\d+(?:\\.\\d+)?)_?(k|tb|gb|mb|weeks?|months?|people?)', data_hint)\n    # Extract categories/labels",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "validate_slide_for_layout",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def validate_slide_for_layout(slide: dict, layout_style: str) -> dict:\n    \"\"\"\n    Validate and adjust slide content for specific layout requirements\n    \"\"\"\n    if layout_style == 'text-heavy':\n        # Ensure sufficient content for text-heavy layout\n        if len(slide.get('content', '')) < 200:\n            slide['content'] += \" This content provides comprehensive coverage with detailed explanations and thorough analysis of all relevant aspects.\"\n        # Ensure adequate bullet points\n        bullets = slide.get('bullets', [])",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "create_error_response",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def create_error_response(error_message: str) -> dict:\n    \"\"\"Create error response structure\"\"\"\n    return {\n        'slides': [{\n            'title': 'Error',\n            'content': f'Sorry, I encountered an error: {error_message}',\n            'bullets': [],\n            'slide_type': 'error'\n        }],\n        'design_options': {},",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "get_theme_guidance",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def get_theme_guidance(theme):\n    \"\"\"Get specific guidance for each theme\"\"\"\n    guidance = {\n        'modern-blue': \"\"\"\n        - Professional, tech-forward approach\n        - Use contemporary language and examples\n        - Emphasize innovation and progress\n        - Include data-driven insights\n        - Modern terminology and current trends\n        \"\"\",",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "get_audience_guidance",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def get_audience_guidance(audience):\n    \"\"\"Get specific guidance for each audience type\"\"\"\n    guidance = {\n        'business': \"\"\"\n        - Professional terminology and business-focused examples\n        - ROI, efficiency, and productivity themes\n        - Corporate case studies and industry insights\n        \"\"\",\n        'academic': \"\"\"\n        - Scholarly approach with research-based content",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "lambda_handler",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def lambda_handler(event, context):\n    \"\"\"\n    Enhanced AWS Lambda handler for generating beautiful presentations using Claude model.\n    \"\"\"\n    try:\n        # Parse event body\n        body = event.get('body')\n        if body and isinstance(body, str):\n            payload = json.loads(body)\n        else:",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "test_enhanced_locally",
+        "kind": 2,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "def test_enhanced_locally():\n    \"\"\"Function for testing enhanced functionality locally\"\"\"\n    event = {\n        'body': json.dumps({\n            \"presentation_id\": \"test-123\",\n            \"topic\": \"AWS Cloud Migration Strategy for Enterprise Applications\",\n            \"slide_count\": 8,\n            \"title\": \"Cloud Migration Strategy\",\n            \"user_id\": \"demo-user\",\n            \"audience\": \"executives\",",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "logger = logging.getLogger()\nlogger.setLevel(logging.INFO)\nCLAUDE_MODEL_ID = CONFIG[\"CLAUDE_MODEL_ID\"]\nMAX_TOKENS = CONFIG[\"MAX_TOKENS\"]\nTEMPERATURE = CONFIG[\"TEMPERATURE\"]\nbedrock_runtime = boto3.client(\"bedrock-runtime\")\ndef generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "CLAUDE_MODEL_ID",
+        "kind": 5,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "CLAUDE_MODEL_ID = CONFIG[\"CLAUDE_MODEL_ID\"]\nMAX_TOKENS = CONFIG[\"MAX_TOKENS\"]\nTEMPERATURE = CONFIG[\"TEMPERATURE\"]\nbedrock_runtime = boto3.client(\"bedrock-runtime\")\ndef generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"\n    try:\n        logger.info(f\"Generating enhanced Claude response with visual intelligence\")",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_TOKENS",
+        "kind": 5,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "MAX_TOKENS = CONFIG[\"MAX_TOKENS\"]\nTEMPERATURE = CONFIG[\"TEMPERATURE\"]\nbedrock_runtime = boto3.client(\"bedrock-runtime\")\ndef generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"\n    try:\n        logger.info(f\"Generating enhanced Claude response with visual intelligence\")\n        start_time = time.time()",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPERATURE",
+        "kind": 5,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "TEMPERATURE = CONFIG[\"TEMPERATURE\"]\nbedrock_runtime = boto3.client(\"bedrock-runtime\")\ndef generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"\n    try:\n        logger.info(f\"Generating enhanced Claude response with visual intelligence\")\n        start_time = time.time()\n        # Extract design preferences",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "bedrock_runtime",
+        "kind": 5,
+        "importPath": "presentations.claude_lambda_function",
+        "description": "presentations.claude_lambda_function",
+        "peekOfCode": "bedrock_runtime = boto3.client(\"bedrock-runtime\")\ndef generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"\n    try:\n        logger.info(f\"Generating enhanced Claude response with visual intelligence\")\n        start_time = time.time()\n        # Extract design preferences\n        design_theme = design_options.get('design_theme', 'clean-minimal')",
+        "detail": "presentations.claude_lambda_function",
+        "documentation": {}
+    },
+    {
+        "label": "UserRegistrationForm",
+        "kind": 6,
+        "importPath": "presentations.forms",
+        "description": "presentations.forms",
+        "peekOfCode": "class UserRegistrationForm(UserCreationForm):\n    \"\"\"Custom user registration form\"\"\"\n    first_name = forms.CharField(\n        max_length=30,\n        required=True,\n        widget=forms.TextInput(attrs={\n            'class': 'form-control',\n            'placeholder': 'First Name'\n        })\n    )",
+        "detail": "presentations.forms",
+        "documentation": {}
+    },
+    {
+        "label": "UserLoginForm",
+        "kind": 6,
+        "importPath": "presentations.forms",
+        "description": "presentations.forms",
+        "peekOfCode": "class UserLoginForm(forms.Form):\n    \"\"\"Custom login form\"\"\"\n    username = forms.CharField(\n        max_length=150,\n        widget=forms.TextInput(attrs={\n            'class': 'form-control',\n            'placeholder': 'Username',\n            'autofocus': True\n        })\n    )",
+        "detail": "presentations.forms",
+        "documentation": {}
+    },
+    {
+        "label": "PresentationCreateForm",
+        "kind": 6,
+        "importPath": "presentations.forms",
+        "description": "presentations.forms",
+        "peekOfCode": "class PresentationCreateForm(forms.ModelForm):\n    \"\"\"Form for creating presentations\"\"\"\n    class Meta:\n        model = Presentation\n        fields = ['title', 'prompt', 'slide_count', 'style']\n        widgets = {\n            'title': forms.TextInput(attrs={\n                'class': 'form-control',\n                'placeholder': 'e.g., AI in Healthcare',\n                'maxlength': '200'",
+        "detail": "presentations.forms",
+        "documentation": {}
+    },
+    {
+        "label": "PresentationFilterForm",
+        "kind": 6,
+        "importPath": "presentations.forms",
+        "description": "presentations.forms",
+        "peekOfCode": "class PresentationFilterForm(forms.Form):\n    \"\"\"Form for filtering presentations\"\"\"\n    STATUS_CHOICES = [('', 'All Statuses')] + Presentation.STATUS_CHOICES\n    STYLE_CHOICES = [('', 'All Styles')] + Presentation.STYLE_CHOICES\n    search = forms.CharField(\n        required=False,\n        widget=forms.TextInput(attrs={\n            'class': 'form-control',\n            'placeholder': 'Search presentations...'\n        })",
+        "detail": "presentations.forms",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "presentations.models",
+        "description": "presentations.models",
+        "peekOfCode": "class User(AbstractUser):\n    \"\"\"Enhanced User model with presentation limits and preferences\"\"\"\n    # Keep existing fields from original model\n    first_name = models.CharField(max_length=30)\n    last_name = models.CharField(max_length=30)\n    email = models.EmailField(unique=True)\n    # Subscription tracking (keep existing logic)\n    presentations_created = models.IntegerField(default=0)\n    monthly_limit = models.IntegerField(default=30)\n    last_reset = models.DateTimeField(default=timezone.now)",
+        "detail": "presentations.models",
+        "documentation": {}
+    },
+    {
+        "label": "Presentation",
+        "kind": 6,
+        "importPath": "presentations.models",
+        "description": "presentations.models",
+        "peekOfCode": "class Presentation(models.Model):\n    \"\"\"Enhanced Presentation model with design options and analytics\"\"\"\n    # Keep existing status choices with same values\n    STATUS_CHOICES = [\n        ('pending', 'Pending'),\n        ('processing', 'Processing'),\n        ('completed', 'Completed'),\n        ('failed', 'Failed'),\n    ]\n    # Keep existing style choices for backward compatibility",
+        "detail": "presentations.models",
+        "documentation": {}
+    },
+    {
+        "label": "PresentationService",
+        "kind": 6,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "class PresentationService:\n    \"\"\"Enhanced service for handling presentation generation with beautification options\"\"\"\n    def __init__(self):\n        self.api_url = getattr(settings, 'EXTERNAL_API_URL', None)\n        self.api_name = self._extract_api_name(self.api_url)\n        if not self.api_url:\n            logger.warning(\"External API URL not configured - API integration disabled\")\n    def _extract_api_name(self, url):\n        if not url:\n            return 'unknown_api'",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "generate_enhanced_claude_response_with_visuals",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def generate_enhanced_claude_response_with_visuals(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate enhanced response with specific visual instructions for programmatic creation\n    \"\"\"\n    try:\n        logger.info(f\"Generating enhanced Claude response with visual intelligence\")\n        start_time = time.time()\n        # Extract design preferences\n        design_theme = design_options.get('design_theme', 'clean-minimal')\n        layout_style = design_options.get('layout_style', 'balanced')",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "parse_claude_content_with_visual_instructions",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def parse_claude_content_with_visual_instructions(content: str, design_options: dict) -> dict:\n    \"\"\"\n    Parse Claude's content and extract both text and visual instructions\n    \"\"\"\n    import re\n    slides = []\n    # Split into slides\n    slide_sections = re.split(r'## Slide \\d+:', content)\n    slide_sections = [s.strip() for s in slide_sections if s.strip()]\n    for idx, section in enumerate(slide_sections):",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "extract_data_from_hint",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def extract_data_from_hint(data_hint: str) -> dict:\n    \"\"\"\n    Extract structured data from LLM's data hint for chart creation\n    \"\"\"\n    data_hint = data_hint.lower()\n    # Extract percentages\n    percentages = re.findall(r'(\\d+)_?percent', data_hint)\n    # Extract numeric values with units  \n    numbers = re.findall(r'(\\d+(?:\\.\\d+)?)_?(k|tb|gb|mb|weeks?|months?|people?)', data_hint)\n    # Extract categories/labels",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "create_error_response",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def create_error_response(error_message: str) -> dict:\n    \"\"\"Create error response structure\"\"\"\n    return {\n        'slides': [{\n            'title': 'Error',\n            'content': f'Sorry, I encountered an error: {error_message}',\n            'bullets': [],\n            'slide_type': 'error'\n        }],\n        'design_options': {},",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_layout_specific_guidance",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def get_layout_specific_guidance(layout_style: str) -> str:\n    \"\"\"Get specific content guidance for each layout style\"\"\"\n    guidance = {\n        'balanced': \"\"\"\n        BALANCED LAYOUT GUIDANCE:\n        - Provide moderate detail in both text and visual suggestions\n        - Content should be 2-3 sentences per slide\n        - Include 4-5 bullet points maximum\n        - Suggest charts for data-heavy slides\n        - Balance information density with visual appeal",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "generate_layout_optimized_claude_response",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def generate_layout_optimized_claude_response(query: str, design_options: dict, group_id: str) -> dict:\n    \"\"\"\n    Generate Claude response optimized for specific layout style\n    \"\"\"\n    try:\n        logger.info(f\"Generating layout-optimized response for {design_options.get('layout_style', 'balanced')}\")\n        start_time = time.time()\n        # Extract design preferences\n        design_theme = design_options.get('design_theme', 'clean-minimal')\n        layout_style = design_options.get('layout_style', 'balanced')",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "get_layout_specific_examples",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def get_layout_specific_examples(layout_style: str) -> str:\n    \"\"\"Provide layout-specific examples to guide Claude\"\"\"\n    examples = {\n        'balanced': \"\"\"\n        BALANCED LAYOUT EXAMPLE - Equal text and visual space:\n        - 2-3 sentences of content + 4-5 bullets + chart suggestion\n        - Visual suggestions for data-heavy slides (60% of slides)\n        \"\"\",\n        'text-heavy': \"\"\"\n        TEXT-HEAVY LAYOUT EXAMPLE - Maximum information:",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "parse_layout_optimized_content",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def parse_layout_optimized_content(content: str, design_options: dict) -> dict:\n    \"\"\"\n    Parse Claude content with layout-specific validation\n    \"\"\"\n    layout_style = design_options.get('layout_style', 'balanced')\n    # Standard parsing\n    structured_content = parse_claude_content_with_visual_instructions(content, design_options)\n    # Layout-specific validation and adjustment\n    for slide in structured_content['slides']:\n        slide = validate_slide_for_layout(slide, layout_style)",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "validate_slide_for_layout",
+        "kind": 2,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "def validate_slide_for_layout(slide: dict, layout_style: str) -> dict:\n    \"\"\"\n    Validate and adjust slide content for specific layout requirements\n    \"\"\"\n    if layout_style == 'text-heavy':\n        # Ensure sufficient content for text-heavy layout\n        if len(slide.get('content', '')) < 200:\n            slide['content'] += \" This content has been expanded to provide comprehensive coverage of the topic with detailed explanations and thorough analysis.\"\n        # Ensure adequate bullet points\n        bullets = slide.get('bullets', [])",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "presentations.services",
+        "description": "presentations.services",
+        "peekOfCode": "logger = logging.getLogger(__name__)\nclass PresentationService:\n    \"\"\"Enhanced service for handling presentation generation with beautification options\"\"\"\n    def __init__(self):\n        self.api_url = getattr(settings, 'EXTERNAL_API_URL', None)\n        self.api_name = self._extract_api_name(self.api_url)\n        if not self.api_url:\n            logger.warning(\"External API URL not configured - API integration disabled\")\n    def _extract_api_name(self, url):\n        if not url:",
+        "detail": "presentations.services",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "presentations.urls",
+        "description": "presentations.urls",
+        "peekOfCode": "urlpatterns = [\n    # Main pages\n    path('', views.dashboard, name='home'),\n    path('dashboard/', views.dashboard, name='dashboard'),\n    # Presentation actions\n    path('presentations/<uuid:presentation_id>/download/', views.download_presentation, name='download'),\n    path('presentations/<uuid:presentation_id>/status/', views.presentation_status, name='status'),\n    # API\n    path('api/callback/', views.lambda_callback, name='lambda_callback'),\n]",
+        "detail": "presentations.urls",
+        "documentation": {}
+    },
+    {
+        "label": "home",
+        "kind": 2,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "def home(request):\n    \"\"\"Home page - redirect to dashboard\"\"\"\n    return redirect('dashboard')\ndef dashboard(request):\n    \"\"\"Enhanced dashboard with beautification options\"\"\"\n    # For demo purposes, let's get or create a default user\n    user, created = User.objects.get_or_create(\n        username='demo_user',\n        defaults={\n            'email': 'demo@example.com',",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "dashboard",
+        "kind": 2,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "def dashboard(request):\n    \"\"\"Enhanced dashboard with beautification options\"\"\"\n    # For demo purposes, let's get or create a default user\n    user, created = User.objects.get_or_create(\n        username='demo_user',\n        defaults={\n            'email': 'demo@example.com',\n            'first_name': 'Demo',\n            'last_name': 'User'\n        }",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "download_presentation",
+        "kind": 2,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "def download_presentation(request, presentation_id):\n    \"\"\"Download completed presentation\"\"\"\n    try:\n        presentation = get_object_or_404(\n            Presentation,\n            id=presentation_id,\n            status='completed'\n        )\n        if not presentation.presentation_file:\n            messages.error(request, 'Presentation file not available.')",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "presentation_status",
+        "kind": 2,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "def presentation_status(request, presentation_id):\n    \"\"\"Get presentation status via AJAX with enhanced information\"\"\"\n    try:\n        presentation = get_object_or_404(Presentation, id=presentation_id)\n        return JsonResponse({\n            'status': presentation.status,\n            'title': presentation.title,\n            'theme': presentation.style,\n            'slide_count': presentation.slide_count,\n            'created_at': presentation.created_at.strftime('%Y-%m-%d %H:%M'),",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "lambda_callback",
+        "kind": 2,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "def lambda_callback(request):\n    \"\"\"Handle callbacks from Lambda function with enhanced data\"\"\"\n    try:\n        logger.info(\"[lambda_callback] Enhanced callback endpoint hit. Raw body: %s\", request.body)\n        data = json.loads(request.body)\n        logger.info(\"[lambda_callback] Parsed enhanced callback data: %s\", data)\n        presentation_id = data.get('presentation_id')\n        if not presentation_id:\n            logger.error(\"[lambda_callback] Missing presentation_id in callback data\")\n            return JsonResponse({'error': 'Missing presentation_id'}, status=400)",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "preview_theme",
+        "kind": 2,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "def preview_theme(request):\n    \"\"\"API endpoint to preview theme configurations\"\"\"\n    if request.method == 'GET':\n        theme = request.GET.get('theme', 'clean-minimal')\n        theme_previews = {\n            'modern-blue': {\n                'name': 'Modern Blue',\n                'description': 'Professional and contemporary with cool blue tones',\n                'colors': ['#667eea', '#764ba2', '#ffffff'],\n                'best_for': ['Business presentations', 'Technology topics', 'Professional meetings']",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "presentations.views",
+        "description": "presentations.views",
+        "peekOfCode": "logger = logging.getLogger(__name__)\ndef home(request):\n    \"\"\"Home page - redirect to dashboard\"\"\"\n    return redirect('dashboard')\ndef dashboard(request):\n    \"\"\"Enhanced dashboard with beautification options\"\"\"\n    # For demo purposes, let's get or create a default user\n    user, created = User.objects.get_or_create(\n        username='demo_user',\n        defaults={",
+        "detail": "presentations.views",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "presentation_generator.asgi",
+        "description": "presentation_generator.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "presentation_generator.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "load_env_file",
+        "kind": 2,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "def load_env_file():\n    env_file = BASE_DIR / '.env'\n    if env_file.exists():\n        with open(env_file, 'r') as f:\n            for line in f:\n                line = line.strip()\n                if line and not line.startswith('#') and '=' in line:\n                    key, value = line.split('=', 1)\n                    os.environ.setdefault(key.strip(), value.strip())\n# Load environment variables from .env file",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "get_bool_env",
+        "kind": 2,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "def get_bool_env(key, default=False):\n    value = os.environ.get(key, str(default)).lower()\n    return value in ('true', '1', 'yes', 'on')\n# Helper function to get list from environment\ndef get_list_env(key, default=None):\n    if default is None:\n        default = []\n    value = os.environ.get(key, '')\n    if value:\n        return [item.strip() for item in value.split(',') if item.strip()]",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "get_list_env",
+        "kind": 2,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "def get_list_env(key, default=None):\n    if default is None:\n        default = []\n    value = os.environ.get(key, '')\n    if value:\n        return [item.strip() for item in value.split(',') if item.strip()]\n    return default\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = os.environ.get('SECRET_KEY', 'django-insecure-change-me-in-production')\n# SECURITY WARNING: don't run with debug turned on in production!",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGGING",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LOGGING = {\n    'version': 1,\n    'disable_existing_loggers': False,\n    'handlers': {\n        'file': {\n            'level': 'INFO',\n            'class': 'logging.FileHandler',\n            'filename': 'c:/Git/presentation_generator/log/presentation_generator.log',\n        },\n        'console': {",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Helper function to read .env file\ndef load_env_file():\n    env_file = BASE_DIR / '.env'\n    if env_file.exists():\n        with open(env_file, 'r') as f:\n            for line in f:\n                line = line.strip()\n                if line and not line.startswith('#') and '=' in line:\n                    key, value = line.split('=', 1)",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "SECRET_KEY = os.environ.get('SECRET_KEY', 'django-insecure-change-me-in-production')\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = get_bool_env('DEBUG', True)\nALLOWED_HOSTS = get_list_env('ALLOWED_HOSTS', ['localhost', '127.0.0.1'])\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "DEBUG = get_bool_env('DEBUG', True)\nALLOWED_HOSTS = get_list_env('ALLOWED_HOSTS', ['localhost', '127.0.0.1'])\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "ALLOWED_HOSTS = get_list_env('ALLOWED_HOSTS', ['localhost', '127.0.0.1'])\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    # Our single app",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'django.contrib.staticfiles',\n    # Our single app\n    'presentations',\n]",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]\nROOT_URLCONF = 'presentation_generator.urls'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "ROOT_URLCONF = 'presentation_generator.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [BASE_DIR / 'templates'],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.debug',\n                'django.template.context_processors.request',",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [BASE_DIR / 'templates'],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.debug',\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "WSGI_APPLICATION = 'presentation_generator.wsgi.application'\n# Database\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Custom User Model\nAUTH_USER_MODEL = 'presentations.User'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "DATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Custom User Model\nAUTH_USER_MODEL = 'presentations.User'\n# Password validation\nAUTH_PASSWORD_VALIDATORS = [",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_USER_MODEL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "AUTH_USER_MODEL = 'presentations.User'\n# Password validation\nAUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',\n    },",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LANGUAGE_CODE = 'en-us'\nTIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\nSTATIC_URL = '/static/'\nSTATIC_ROOT = BASE_DIR / 'staticfiles'\nSTATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "TIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\nSTATIC_URL = '/static/'\nSTATIC_ROOT = BASE_DIR / 'staticfiles'\nSTATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\nSTATIC_URL = '/static/'\nSTATIC_ROOT = BASE_DIR / 'staticfiles'\nSTATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\nSTATIC_URL = '/static/'\nSTATIC_ROOT = BASE_DIR / 'staticfiles'\nSTATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "STATIC_URL = '/static/'\nSTATIC_ROOT = BASE_DIR / 'staticfiles'\nSTATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\n# Login/Logout URLs\nLOGIN_URL = '/login/'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_ROOT",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "STATIC_ROOT = BASE_DIR / 'staticfiles'\nSTATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\n# Login/Logout URLs\nLOGIN_URL = '/login/'\nLOGIN_REDIRECT_URL = '/'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATICFILES_DIRS",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "STATICFILES_DIRS = [BASE_DIR / 'static']\n# Media files\nMEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\n# Login/Logout URLs\nLOGIN_URL = '/login/'\nLOGIN_REDIRECT_URL = '/'\nLOGOUT_REDIRECT_URL = '/login/'",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MEDIA_URL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "MEDIA_URL = '/media/'\nMEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\n# Login/Logout URLs\nLOGIN_URL = '/login/'\nLOGIN_REDIRECT_URL = '/'\nLOGOUT_REDIRECT_URL = '/login/'\n# AWS Configuration\nAWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MEDIA_ROOT",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "MEDIA_ROOT = BASE_DIR / 'media'\n# Default primary key field type\nDEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\n# Login/Logout URLs\nLOGIN_URL = '/login/'\nLOGIN_REDIRECT_URL = '/'\nLOGOUT_REDIRECT_URL = '/login/'\n# AWS Configuration\nAWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')\nAWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_AUTO_FIELD",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'\n# Login/Logout URLs\nLOGIN_URL = '/login/'\nLOGIN_REDIRECT_URL = '/'\nLOGOUT_REDIRECT_URL = '/login/'\n# AWS Configuration\nAWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')\nAWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')\nAWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN_URL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LOGIN_URL = '/login/'\nLOGIN_REDIRECT_URL = '/'\nLOGOUT_REDIRECT_URL = '/login/'\n# AWS Configuration\nAWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')\nAWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')\nAWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN_REDIRECT_URL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LOGIN_REDIRECT_URL = '/'\nLOGOUT_REDIRECT_URL = '/login/'\n# AWS Configuration\nAWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')\nAWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')\nAWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGOUT_REDIRECT_URL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LOGOUT_REDIRECT_URL = '/login/'\n# AWS Configuration\nAWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')\nAWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')\nAWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AWS_ACCESS_KEY_ID",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "AWS_ACCESS_KEY_ID = os.environ.get('AWS_ACCESS_KEY_ID', '')\nAWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')\nAWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration\nCLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AWS_SECRET_ACCESS_KEY",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "AWS_SECRET_ACCESS_KEY = os.environ.get('AWS_SECRET_ACCESS_KEY', '')\nAWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration\nCLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AWS_STORAGE_BUCKET_NAME",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "AWS_STORAGE_BUCKET_NAME = os.environ.get('AWS_STORAGE_BUCKET_NAME', '')\nAWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration\nCLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration\nDYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AWS_S3_REGION_NAME",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "AWS_S3_REGION_NAME = os.environ.get('AWS_S3_REGION_NAME', 'us-east-1')\n# Lambda Configuration\nLAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration\nCLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration\nDYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')\nDYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LAMBDA_FUNCTION_NAME",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LAMBDA_FUNCTION_NAME = os.environ.get('LAMBDA_FUNCTION_NAME', 'presentation-generator')\nLAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration\nCLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration\nDYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')\nDYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')\n# S3 Configuration\nUSE_S3 = get_bool_env('USE_S3', False)",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LAMBDA_REGION",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "LAMBDA_REGION = os.environ.get('LAMBDA_REGION', 'us-east-1')\n# Claude AI Configuration\nCLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration\nDYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')\nDYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')\n# S3 Configuration\nUSE_S3 = get_bool_env('USE_S3', False)\nEXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CLAUDE_API_KEY",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "CLAUDE_API_KEY = os.environ.get('CLAUDE_API_KEY', '')\nCLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration\nDYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')\nDYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')\n# S3 Configuration\nUSE_S3 = get_bool_env('USE_S3', False)\nEXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CLAUDE_MODEL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "CLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-3-sonnet-20240229')\n# DynamoDB Configuration\nDYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')\nDYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')\n# S3 Configuration\nUSE_S3 = get_bool_env('USE_S3', False)\nEXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DYNAMODB_REGION",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "DYNAMODB_REGION = os.environ.get('DYNAMODB_REGION', 'us-east-1')\nDYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')\n# S3 Configuration\nUSE_S3 = get_bool_env('USE_S3', False)\nEXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DYNAMODB_TABLE_PREFIX",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "DYNAMODB_TABLE_PREFIX = os.environ.get('DYNAMODB_TABLE_PREFIX', 'presentation_')\n# S3 Configuration\nUSE_S3 = get_bool_env('USE_S3', False)\nEXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_S3",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "USE_S3 = get_bool_env('USE_S3', False)\nEXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "EXTERNAL_API_URL",
+        "kind": 5,
+        "importPath": "presentation_generator.settings",
+        "description": "presentation_generator.settings",
+        "peekOfCode": "EXTERNAL_API_URL = \"https://zdnibegg93.execute-api.us-east-1.amazonaws.com/dev/presentation-generator\"",
+        "detail": "presentation_generator.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "presentation_generator.urls",
+        "description": "presentation_generator.urls",
+        "peekOfCode": "urlpatterns = [\n    path('admin/', admin.site.urls),\n    path('', include('presentations.urls')),\n]\n# Serve media files in development\nif settings.DEBUG:\n    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)\n    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)",
+        "detail": "presentation_generator.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "presentation_generator.wsgi",
+        "description": "presentation_generator.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "presentation_generator.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "clean_db",
+        "description": "clean_db",
+        "peekOfCode": "def main():\n    # See what you have\n    # Generated by AIG Copilot - start\n    processing = Presentation.objects.filter(status='processing')\n    print(f\"Found {processing} stuck presentations\")\n    if processing > 0:\n        # Show details\n        for p in processing:\n            print(f\"- {p.title} (Created: {p.created_at})\")\n        # Ask for confirmation",
+        "detail": "clean_db",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'presentation_generator.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]

@@ -1,0 +1,682 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - AI Presentation Generator{% endblock %}
+
+{% block extra_css %}
+<style>
+.theme-preview {
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.theme-preview:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.theme-preview.selected {
+    border-color: #007bff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,123,255,0.25);
+}
+
+.template-card {
+    height: 120px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.template-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+}
+
+.color-palette {
+    display: flex;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.color-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.advanced-options {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.option-group {
+    margin-bottom: 20px;
+}
+
+.option-group:last-child {
+    margin-bottom: 0;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #007bff;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+.layout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.layout-option {
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.layout-option:hover {
+    border-color: #007bff;
+    background-color: #f8f9fa;
+}
+
+.layout-option.selected {
+    border-color: #007bff;
+    background-color: #e3f2fd;
+}
+
+.font-preview {
+    padding: 8px 12px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.font-preview:hover {
+    border-color: #007bff;
+    background-color: #f8f9fa;
+}
+
+.font-preview.selected {
+    border-color: #007bff;
+    background-color: #e3f2fd;
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <!-- Welcome Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="hero-section" style="padding: 3rem 0; border-radius: 15px;">
+                <div class="hero-content text-center">
+                    <h1 class="h2 mb-2">
+                        <i class="fas fa-sparkles me-2"></i>
+                        Welcome back, {{ user.first_name|default:user.username }}!
+                    </h1>
+                    <p class="mb-0 opacity-90">
+                        Create stunning presentations with AI-powered design
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="row mb-4">
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="stats-card">
+                <i class="fas fa-presentation-screen text-primary"></i>
+                <h4>{{ total_presentations }}</h4>
+                <small>Total Created</small>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="stats-card">
+                <i class="fas fa-check-circle text-success"></i>
+                <h4>{{ completed_presentations }}</h4>
+                <small>Completed</small>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="stats-card">
+                <i class="fas fa-clock text-warning"></i>
+                <h4>{{ processing_presentations }}</h4>
+                <small>Processing</small>
+            </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="stats-card">
+                <i class="fas fa-bolt text-info"></i>
+                <h4>{{ presentations_left }}</h4>
+                <small>Remaining</small>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row">
+        <!-- Create Presentation Form -->
+        <div class="col-xl-8 col-lg-7 mb-4">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-magic me-2"></i>
+                        Create New Presentation
+                    </h5>
+                </div>
+                <div class="card-body">
+                    {% if presentations_left > 0 %}
+                        <form method="post" id="createForm" novalidate>
+                            {% csrf_token %}
+                            
+                            <!-- Basic Information -->
+                            <div class="mb-4">
+                                <h6 class="text-primary mb-3">
+                                    <i class="fas fa-info-circle me-1"></i>
+                                    Basic Information
+                                </h6>
+                                
+                                <div class="mb-3">
+                                    <label for="title" class="form-label">
+                                        <i class="fas fa-heading me-1"></i>
+                                        Presentation Title *
+                                    </label>
+                                    <input type="text" class="form-control" name="title" id="title" 
+                                           placeholder="e.g., The Future of Artificial Intelligence" 
+                                           required maxlength="200" minlength="3">
+                                    <div class="form-text">Give your presentation a clear, descriptive title</div>
+                                    <div class="invalid-feedback">Please provide a title (3-200 characters)</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="prompt" class="form-label">
+                                        <i class="fas fa-comments me-1"></i>
+                                        Describe Your Presentation *
+                                    </label>
+                                    <textarea class="form-control" name="prompt" id="prompt" rows="4" 
+                                            placeholder="Example: Create a presentation about how artificial intelligence is transforming various industries. Include current applications, benefits, challenges, and future prospects. The audience will be business professionals who want to understand AI's impact on their industries." 
+                                            required minlength="10"></textarea>
+                                    <div class="form-text">Be specific about your topic, audience, and key points to cover</div>
+                                    <div class="invalid-feedback">Please provide a detailed description (minimum 10 characters)</div>
+                                </div>
+                                
+                                <div class="row">
+                                    <div class="col-sm-6 mb-3">
+                                        <label for="slide_count" class="form-label">
+                                            <i class="fas fa-list-ol me-1"></i>
+                                            Number of Slides
+                                        </label>
+                                        <select class="form-select" name="slide_count" id="slide_count" required>
+                                            <option value="5">5 slides</option>
+                                            <option value="8">8 slides</option>
+                                            <option value="10" selected>10 slides</option>
+                                            <option value="12">12 slides</option>
+                                            <option value="15">15 slides</option>
+                                            <option value="20">20 slides</option>
+                                            <option value="25">25 slides</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div class="col-sm-6 mb-3">
+                                        <label for="audience" class="form-label">
+                                            <i class="fas fa-users me-1"></i>
+                                            Target Audience
+                                        </label>
+                                        <select class="form-select" name="audience" id="audience" required>
+                                            <option value="business">Business Professionals</option>
+                                            <option value="academic">Academics & Researchers</option>
+                                            <option value="students">Students</option>
+                                            <option value="executives">C-Level Executives</option>
+                                            <option value="technical">Technical Teams</option>
+                                            <option value="general">General Audience</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Design Theme Selection -->
+                            <div class="mb-4">
+                                <h6 class="text-primary mb-3">
+                                    <i class="fas fa-palette me-1"></i>
+                                    Choose Design Theme
+                                </h6>
+                                
+                                <div class="row" id="themeSelection">
+                                    <div class="col-md-3 col-sm-6 mb-3">
+                                        <div class="theme-preview card" data-theme="modern-blue" onclick="selectTheme(this)">
+                                            <div class="template-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                                <div class="template-overlay">
+                                                    <span>Modern Blue</span>
+                                                </div>
+                                            </div>
+                                            <div class="card-body p-2">
+                                                <div class="color-palette">
+                                                    <div class="color-dot" style="background-color: #667eea;"></div>
+                                                    <div class="color-dot" style="background-color: #764ba2;"></div>
+                                                    <div class="color-dot" style="background-color: #ffffff;"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-3 col-sm-6 mb-3">
+                                        <div class="theme-preview card" data-theme="elegant-dark" onclick="selectTheme(this)">
+                                            <div class="template-card" style="background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);">
+                                                <div class="template-overlay">
+                                                    <span>Elegant Dark</span>
+                                                </div>
+                                            </div>
+                                            <div class="card-body p-2">
+                                                <div class="color-palette">
+                                                    <div class="color-dot" style="background-color: #2c3e50;"></div>
+                                                    <div class="color-dot" style="background-color: #e74c3c;"></div>
+                                                    <div class="color-dot" style="background-color: #ecf0f1;"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-3 col-sm-6 mb-3">
+                                        <div class="theme-preview card" data-theme="vibrant-gradient" onclick="selectTheme(this)">
+                                            <div class="template-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                                <div class="template-overlay">
+                                                    <span>Vibrant</span>
+                                                </div>
+                                            </div>
+                                            <div class="card-body p-2">
+                                                <div class="color-palette">
+                                                    <div class="color-dot" style="background-color: #f093fb;"></div>
+                                                    <div class="color-dot" style="background-color: #f5576c;"></div>
+                                                    <div class="color-dot" style="background-color: #ffffff;"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-3 col-sm-6 mb-3">
+                                        <div class="theme-preview card selected" data-theme="clean-minimal" onclick="selectTheme(this)">
+                                            <div class="template-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border: 1px solid #dee2e6;">
+                                                <div class="template-overlay" style="background: linear-gradient(135deg, rgba(73,80,87,0.8) 0%, rgba(52,58,64,0.6) 100%);">
+                                                    <span>Clean & Minimal</span>
+                                                </div>
+                                            </div>
+                                            <div class="card-body p-2">
+                                                <div class="color-palette">
+                                                    <div class="color-dot" style="background-color: #ffffff;"></div>
+                                                    <div class="color-dot" style="background-color: #495057;"></div>
+                                                    <div class="color-dot" style="background-color: #007bff;"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <input type="hidden" name="design_theme" id="design_theme" value="clean-minimal">
+                            </div>
+
+                            <!-- Layout Style -->
+                            <div class="mb-4">
+                                <h6 class="text-primary mb-3">
+                                    <i class="fas fa-th-large me-1"></i>
+                                    Layout Style
+                                </h6>
+                                
+                                <div class="layout-grid">
+                                    <div class="layout-option selected" data-layout="balanced" onclick="selectLayout(this)">
+                                        <i class="fas fa-balance-scale fa-2x mb-2"></i>
+                                        <div><strong>Balanced</strong></div>
+                                        <small>Equal text & visuals</small>
+                                    </div>
+                                    <div class="layout-option" data-layout="text-heavy" onclick="selectLayout(this)">
+                                        <i class="fas fa-align-left fa-2x mb-2"></i>
+                                        <div><strong>Text Focus</strong></div>
+                                        <small>More detailed content</small>
+                                    </div>
+                                    <div class="layout-option" data-layout="visual-heavy" onclick="selectLayout(this)">
+                                        <i class="fas fa-images fa-2x mb-2"></i>
+                                        <div><strong>Visual Focus</strong></div>
+                                        <small>More charts & graphics</small>
+                                    </div>
+                                    <div class="layout-option" data-layout="minimal" onclick="selectLayout(this)">
+                                        <i class="fas fa-minus fa-2x mb-2"></i>
+                                        <div><strong>Minimal</strong></div>
+                                        <small>Clean & simple</small>
+                                    </div>
+                                </div>
+                                
+                                <input type="hidden" name="layout_style" id="layout_style" value="balanced">
+                            </div>
+
+                            <!-- Typography -->
+                            <div class="mb-4">
+                                <h6 class="text-primary mb-3">
+                                    <i class="fas fa-font me-1"></i>
+                                    Typography
+                                </h6>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Font Pairing</label>
+                                        <div id="fontSelection">
+                                            <div class="font-preview selected" data-font="modern" onclick="selectFont(this)">
+                                                <div style="font-family: 'Segoe UI', sans-serif; font-weight: 600;">Modern Sans</div>
+                                                <small style="color: #6c757d;">Clean and professional</small>
+                                            </div>
+                                            <div class="font-preview" data-font="classic" onclick="selectFont(this)">
+                                                <div style="font-family: 'Times New Roman', serif; font-weight: 600;">Classic Serif</div>
+                                                <small style="color: #6c757d;">Traditional and elegant</small>
+                                            </div>
+                                            <div class="font-preview" data-font="creative" onclick="selectFont(this)">
+                                                <div style="font-family: 'Comic Sans MS', cursive; font-weight: 600;">Creative Fun</div>
+                                                <small style="color: #6c757d;">Playful and engaging</small>
+                                            </div>
+                                        </div>
+                                        <input type="hidden" name="font_style" id="font_style" value="modern">
+                                    </div>
+                                    
+                                    <div class="col-md-6 mb-3">
+                                        <label for="font_size" class="form-label">Font Size Preference</label>
+                                        <select class="form-select" name="font_size" id="font_size">
+                                            <option value="small">Small (Better for detailed content)</option>
+                                            <option value="medium" selected>Medium (Balanced readability)</option>
+                                            <option value="large">Large (Better for presentations)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Advanced Options -->
+                            <div class="advanced-options">
+                                <h6 class="text-primary mb-3">
+                                    <i class="fas fa-cog me-1"></i>
+                                    Advanced Design Options
+                                </h6>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="option-group">
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <label class="form-label mb-0">Include Charts & Graphs</label>
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox" name="include_charts" id="include_charts" checked>
+                                                    <span class="slider"></span>
+                                                </label>
+                                            </div>
+                                            <small class="text-muted">Automatically generate relevant data visualizations</small>
+                                        </div>
+                                        
+                                        <div class="option-group">
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <label class="form-label mb-0">Icon Integration</label>
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox" name="include_icons" id="include_icons" checked>
+                                                    <span class="slider"></span>
+                                                </label>
+                                            </div>
+                                            <small class="text-muted">Add relevant icons to enhance visual appeal</small>
+                                        </div>
+                                        
+                                        <div class="option-group">
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <label class="form-label mb-0">Transition Effects</label>
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox" name="include_transitions" id="include_transitions">
+                                                    <span class="slider"></span>
+                                                </label>
+                                            </div>
+                                            <small class="text-muted">Add smooth slide transitions</small>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-6">
+                                        <div class="option-group">
+                                            <label for="brand_colors" class="form-label">Brand Colors (Optional)</label>
+                                            <div class="input-group">
+                                                <input type="color" class="form-control form-control-color" name="primary_color" id="primary_color" value="#007bff">
+                                                <input type="color" class="form-control form-control-color" name="secondary_color" id="secondary_color" value="#6c757d">
+                                            </div>
+                                            <small class="text-muted">Choose your brand colors</small>
+                                        </div>
+                                        
+                                        <div class="option-group">
+                                            <label for="animation_level" class="form-label">Animation Level</label>
+                                            <select class="form-select" name="animation_level" id="animation_level">
+                                                <option value="none">None</option>
+                                                <option value="subtle" selected>Subtle</option>
+                                                <option value="moderate">Moderate</option>
+                                                <option value="dynamic">Dynamic</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="d-grid mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                                    <i class="fas fa-sparkles me-2"></i>
+                                    Generate Beautiful Presentation
+                                </button>
+                            </div>
+                        </form>
+                    {% else %}
+                        <div class="text-center py-4">
+                            <div class="mb-3">
+                                <i class="fas fa-exclamation-triangle fa-3x text-warning"></i>
+                            </div>
+                            <h5 class="text-dark">Monthly Limit Reached</h5>
+                            <p class="text-muted mb-3">
+                                You've used all {{ user.monthly_limit }} presentations for this month.
+                            </p>
+                            <div class="alert alert-info">
+                                <small>
+                                    <i class="fas fa-info-circle me-1"></i>
+                                    Your limit will reset automatically next month, or you can upgrade for unlimited access.
+                                </small>
+                            </div>
+                            <button class="btn btn-outline-primary" disabled>
+                                <i class="fas fa-crown me-2"></i>Upgrade Plan (Coming Soon)
+                            </button>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        
+        <!-- My Presentations List -->
+        <div class="col-xl-4 col-lg-5 mb-4">
+            <div class="card h-100">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">
+                        <i class="fas fa-folder me-2"></i>
+                        My Presentations
+                    </h5>
+                    <button class="btn btn-outline-light btn-sm" onclick="refreshPresentations()" title="Refresh list">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                </div>
+                <div class="card-body p-0">
+                    <div style="max-height: 500px; overflow-y: auto;">
+                        {% if presentations %}
+                            {% for presentation in presentations %}
+                            <div class="presentation-item border-0 border-bottom" data-id="{{ presentation.id }}">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div class="flex-grow-1 me-3">
+                                        <h6 class="mb-1 fw-bold text-dark">
+                                            {{ presentation.title|truncatechars:40 }}
+                                        </h6>
+                                        <div class="mb-1">
+                                            <small class="text-muted">
+                                                <i class="fas fa-list-ol me-1"></i>{{ presentation.slide_count }} slides
+                                                <span class="mx-2">•</span>
+                                                <i class="fas fa-palette me-1"></i>{{ presentation.style|capfirst }}
+                                            </small>
+                                        </div>
+                                        <small class="text-muted">
+                                            <i class="fas fa-clock me-1"></i>
+                                            {{ presentation.created_at|timesince }} ago
+                                        </small>
+                                    </div>
+                                    <div class="text-end">
+                                        {% if presentation.status == 'completed' %}
+                                            <div class="mb-2">
+                                                <span class="badge bg-success status-badge">
+                                                    <i class="fas fa-check me-1"></i>Ready
+                                                </span>
+                                            </div>
+                                            <a href="{% url 'download' presentation.id %}" 
+                                               class="btn btn-primary btn-sm shadow-hover"
+                                               onclick="trackDownload('{{ presentation.id }}')">
+                                                <i class="fas fa-download me-1"></i>Download
+                                            </a>
+                                        {% elif presentation.status == 'processing' %}
+                                            <span class="badge bg-info status-badge">
+                                                <span class="loading-spinner me-1" style="width: 12px; height: 12px;"></span>
+                                                Processing
+                                            </span>
+                                        {% elif presentation.status == 'pending' %}
+                                            <span class="badge bg-warning status-badge">
+                                                <i class="fas fa-clock me-1"></i>Pending
+                                            </span>
+                                        {% elif presentation.status == 'failed' %}
+                                            <div class="text-end">
+                                                <div class="mb-1">
+                                                    <span class="badge bg-danger status-badge">
+                                                        <i class="fas fa-times me-1"></i>Failed
+                                                    </span>
+                                                </div>
+                                                <button class="btn btn-outline-secondary btn-sm" 
+                                                        onclick="retryPresentation('{{ presentation.id }}')" 
+                                                        title="Retry generation">
+                                                    <i class="fas fa-redo me-1"></i>Retry
+                                                </button>
+                                            </div>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        {% else %}
+                            <div class="text-center py-5">
+                                <div class="mb-3">
+                                    <i class="fas fa-presentation-screen fa-3x text-muted"></i>
+                                </div>
+                                <h6 class="text-dark">No presentations yet</h6>
+                                <p class="text-muted mb-3">Create your first AI-powered presentation!</p>
+                                <small class="text-muted">Fill out the form on the left to get started</small>
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function selectTheme(element) {
+    // Remove selected class from all themes
+    document.querySelectorAll('.theme-preview').forEach(el => el.classList.remove('selected'));
+    // Add selected class to clicked theme
+    element.classList.add('selected');
+    // Update hidden input
+    document.getElementById('design_theme').value = element.dataset.theme;
+}
+
+function selectLayout(element) {
+    // Remove selected class from all layouts
+    document.querySelectorAll('.layout-option').forEach(el => el.classList.remove('selected'));
+    // Add selected class to clicked layout
+    element.classList.add('selected');
+    // Update hidden input
+    document.getElementById('layout_style').value = element.dataset.layout;
+}
+
+function selectFont(element) {
+    // Remove selected class from all fonts
+    document.querySelectorAll('.font-preview').forEach(el => el.classList.remove('selected'));
+    // Add selected class to clicked font
+    element.classList.add('selected');
+    // Update hidden input
+    document.getElementById('font_style').value = element.dataset.font;
+}
+
+// Enhanced form validation
+document.addEventListener('DOMContentLoaded', function() {
+    // Existing dashboard initialization
+    if (window.DashboardJS && window.DashboardJS.initializeDashboardConfig) {
+        window.DashboardJS.initializeDashboardConfig({
+            csrfToken: '{{ csrf_token }}',
+            urls: {
+                dashboard: '{% url "dashboard" %}',
+                status: '{% url "status" "00000000-0000-0000-0000-000000000000" %}',
+                download: '{% url "download" "00000000-0000-0000-0000-000000000000" %}'
+            }
+        });
+    }
+});
+</script>
+{% endblock %}
+
+{% block extra_js %}
+<!-- Dashboard JavaScript -->
+<script src="{% load static %}{% static 'js/dashboard.js' %}"></script>
+{% endblock %}
